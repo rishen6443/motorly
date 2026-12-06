@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+  <title id="title">Motorly system architecture</title>
+  <desc id="description">The browser presents the HTML, CSS and JavaScript interface and loads JSON catalogs. It sends API requests to the PHP backend running under XAMPP, which reads and writes customer and booking data in MySQL.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#65748a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202b3c; }
+      .box { fill: #fff; stroke-width: 2.5; }
+      .heading { font-size: 23px; font-weight: 700; text-anchor: middle; }
+      .body { font-size: 16px; fill: #536176; text-anchor: middle; }
+      .small { font-size: 14px; fill: #68758a; text-anchor: middle; }
+      .flow { stroke: #65748a; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 15px; font-weight: 700; fill: #3d4b60; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="1200" height="700" rx="20" fill="#f5f7fb"/>
+  <text x="600" y="52" font-size="28" font-weight="700" text-anchor="middle">Motorly System Architecture</text>
+  <text x="600" y="82" font-size="15" fill="#68758a" text-anchor="middle">Local deployment using XAMPP, PHP and MySQL</text>
+
+  <rect class="box" x="250" y="125" width="700" height="155" rx="18" stroke="#6887c7"/>
+  <text class="heading" x="600" y="163">Client / Browser UI</text>
+  <text class="body" x="600" y="197">index.html · styles.css · app.js</text>
+  <text class="body" x="600" y="224">Sign in, profile, booking form, My bookings and history</text>
+  <rect x="390" y="241" width="420" height="27" rx="13" fill="#edf2fc"/>
+  <text class="small" x="600" y="260">Reads vehicle-catalog.json and service-catalog.json</text>
+
+  <path class="flow" d="M600 285 V365"/>
+  <text class="label" x="600" y="319">HTTP requests / JSON responses</text>
+  <text class="small" x="600" y="341">Authentication, profile and booking API</text>
+
+  <rect class="box" x="250" y="375" width="700" height="135" rx="18" stroke="#55a68b"/>
+  <text class="heading" x="600" y="416">PHP Backend API</text>
+  <text class="body" x="600" y="449">api/index.php</text>
+  <text class="small" x="600" y="478">Validates input, manages sessions and performs database operations</text>
+  <rect x="492" y="487" width="216" height="24" rx="12" fill="#e8f5ef"/>
+  <text class="small" x="600" y="504">Served locally by XAMPP PHP</text>
+
+  <path class="flow" d="M600 515 V582"/>
+  <text class="label" x="600" y="548">PDO MySQL connection</text>
+
+  <rect class="box" x="250" y="592" width="700" height="82" rx="18" stroke="#d39953"/>
+  <text class="heading" x="600" y="626">MySQL Database: motorly</text>
+  <text class="small" x="600" y="653">users · service_bookings · vehicles · service_records · reminders</text>
+</svg>

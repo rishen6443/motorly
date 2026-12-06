@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title description">
+  <title id="title">Motorly software development lifecycle</title>
+  <desc id="description">A lifecycle from requirements analysis through system design, implementation, testing, deployment, and evaluation, with evaluation feeding improvements into the next cycle.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#68758a"/>
+    </marker>
+    <marker id="feedback-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#e47756"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202b3c; }
+      .stage { fill: #fff; stroke: #d7deea; stroke-width: 2; }
+      .stage-title { font-size: 19px; font-weight: 700; text-anchor: middle; }
+      .stage-detail { font-size: 14px; fill: #5e6a7d; text-anchor: middle; }
+      .arrow { stroke: #68758a; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .feedback { stroke: #e47756; stroke-width: 2.5; stroke-dasharray: 8 7; fill: none; marker-end: url(#feedback-arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="20" fill="#f5f7fb"/>
+  <text x="600" y="52" font-size="27" font-weight="700" text-anchor="middle">Motorly Software Development Lifecycle</text>
+  <text x="600" y="80" font-size="15" fill="#68758a" text-anchor="middle">Iterative development from requirements to evaluation</text>
+
+  <rect class="stage" x="35" y="145" width="175" height="130" rx="14"/>
+  <text class="stage-title" x="122.5" y="190">Requirements</text>
+  <text class="stage-title" x="122.5" y="215">Analysis</text>
+  <text class="stage-detail" x="122.5" y="246">Identify user and</text>
+  <text class="stage-detail" x="122.5" y="265">booking needs</text>
+
+  <rect class="stage" x="255" y="145" width="175" height="130" rx="14"/>
+  <text class="stage-title" x="342.5" y="200">System Design</text>
+  <text class="stage-detail" x="342.5" y="232">Plan screens, API,</text>
+  <text class="stage-detail" x="342.5" y="251">data and workflow</text>
+
+  <rect class="stage" x="475" y="145" width="175" height="130" rx="14"/>
+  <text class="stage-title" x="562.5" y="200">Implementation</text>
+  <text class="stage-detail" x="562.5" y="232">Build frontend, PHP</text>
+  <text class="stage-detail" x="562.5" y="251">API and database</text>
+
+  <rect class="stage" x="695" y="145" width="175" height="130" rx="14"/>
+  <text class="stage-title" x="782.5" y="200">Testing</text>
+  <text class="stage-detail" x="782.5" y="232">Check features,</text>
+  <text class="stage-detail" x="782.5" y="251">validation and errors</text>
+
+  <rect class="stage" x="915" y="145" width="250" height="130" rx="14"/>
+  <text class="stage-title" x="1040" y="200">Deployment &amp;</text>
+  <text class="stage-title" x="1040" y="224">Evaluation</text>
+  <text class="stage-detail" x="1040" y="251">Run on PHP/MySQL;</text>
+  <text class="stage-detail" x="1040" y="270">review and improve</text>
+
+  <path class="arrow" d="M212 210 H247"/>
+  <path class="arrow" d="M432 210 H467"/>
+  <path class="arrow" d="M652 210 H687"/>
+  <path class="arrow" d="M872 210 H907"/>
+  <path class="feedback" d="M1040 286 V345 H122 V284"/>
+  <text x="580" y="373" font-size="14" font-weight="700" fill="#c65d40" text-anchor="middle">Evaluation feedback informs the next development cycle</text>
+</svg>

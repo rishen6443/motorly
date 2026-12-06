@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img" aria-labelledby="title description">
+  <title id="title">Motorly customer booking workflow</title>
+  <desc id="description">Customer signs in or registers, session is checked, then chooses a date and time, selects a vehicle and service, reviews the estimate, submits the request to the PHP API for validation and storage in MySQL, and tracks it in My bookings. At the requested time the status changes automatically and the booking appears in history.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#65748a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202b3c; }
+      .node { fill: #fff; stroke: #cbd5e3; stroke-width: 2; }
+      .start { fill: #e8f5ef; stroke: #55a68b; stroke-width: 2; }
+      .finish { fill: #edf2fc; stroke: #6887c7; stroke-width: 2; }
+      .decision { fill: #fff6e8; stroke: #d39953; stroke-width: 2; }
+      .node-text { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .detail { font-size: 14px; font-weight: 400; fill: #536176; text-anchor: middle; }
+      .arrow { stroke: #65748a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .edge-label { font-size: 14px; font-weight: 700; fill: #536176; }
+    </style>
+  </defs>
+  <rect width="1200" height="1120" rx="20" fill="#f5f7fb"/>
+  <text x="600" y="48" font-size="28" font-weight="700" text-anchor="middle">Motorly Booking Workflow</text>
+  <text x="600" y="76" font-size="15" fill="#68758a" text-anchor="middle">Customer request flow and time-based booking status</text>
+
+  <rect class="start" x="435" y="102" width="330" height="58" rx="29"/>
+  <text class="node-text" x="600" y="138">Start</text>
+  <path class="arrow" d="M600 160 V192"/>
+
+  <rect class="node" x="390" y="200" width="420" height="78" rx="14"/>
+  <text class="node-text" x="600" y="231">Login or Register</text>
+  <text class="detail" x="600" y="256">Create an account or sign in</text>
+  <path class="arrow" d="M600 278 V314"/>
+
+  <polygon class="decision" points="600,320 760,375 600,430 440,375"/>
+  <text class="node-text" x="600" y="371">Session valid?</text>
+  <text class="detail" x="600" y="394">Check account and session</text>
+  <path class="arrow" d="M440 375 H230 V239 H382"/>
+  <text class="edge-label" x="255" y="362">No</text>
+  <path class="arrow" d="M600 430 V466"/>
+  <text class="edge-label" x="615" y="454">Yes</text>
+
+  <rect class="node" x="390" y="474" width="420" height="80" rx="14"/>
+  <text class="node-text" x="600" y="505">Step 1: Choose date and time</text>
+  <text class="detail" x="600" y="531">15-minute preferred slot, 8:00 AM–7:30 PM MYT</text>
+  <path class="arrow" d="M600 554 V590"/>
+
+  <rect class="node" x="390" y="598" width="420" height="80" rx="14"/>
+  <text class="node-text" x="600" y="629">Step 2: Choose vehicle</text>
+  <text class="detail" x="600" y="655">Select brand, model, year and number plate</text>
+  <path class="arrow" d="M600 678 V714"/>
+
+  <rect class="node" x="390" y="722" width="420" height="94" rx="14"/>
+  <text class="node-text" x="600" y="753">Step 3: Choose service and enter details</text>
+  <text class="detail" x="600" y="779">View MYR estimate; enter contact details and optional notes</text>
+  <text class="detail" x="600" y="801">Add home address to profile if prompted</text>
+  <path class="arrow" d="M600 816 V852"/>
+
+  <rect class="node" x="390" y="860" width="420" height="78" rx="14"/>
+  <text class="node-text" x="600" y="891">Submit booking request</text>
+  <text class="detail" x="600" y="916">PHP API validates the request and saves it to MySQL</text>
+  <path class="arrow" d="M600 938 V972"/>
+
+  <rect class="finish" x="390" y="980" width="420" height="82" rx="14"/>
+  <text class="node-text" x="600" y="1011">View in My bookings</text>
+  <text class="detail" x="600" y="1037">Starts as pending; customer can cancel while pending</text>
+  <path class="arrow" d="M810 1021 H1165 V842 H1155"/>
+
+  <rect class="finish" x="850" y="794" width="300" height="96" rx="14"/>
+  <text class="node-text" x="1000" y="827">Appointment time arrives</text>
+  <text class="detail" x="1000" y="853">Motorly automatically marks it</text>
+  <text class="detail" x="1000" y="873">confirmed and moves it to history</text>
+  <path class="arrow" d="M1000 794 V732 H820"/>
+  <text class="edge-label" x="834" y="750">Scheduled time</text>
+  <text x="600" y="1092" font-size="13" fill="#68758a" text-anchor="middle">Time-based confirmation is not confirmation from a workshop.</text>
+</svg>
