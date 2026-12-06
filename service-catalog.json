@@ -1,0 +1,34 @@
+{
+  "notice": "Planning estimates in MYR for common independent-workshop parts and labour. They are not live quotes; exact fitment, part brand, engine, location and workshop can change the price.",
+  "classes": {
+    "compact": "Compact / small-engine car",
+    "standard": "Standard sedan / hatchback",
+    "suv": "SUV / MPV / larger vehicle",
+    "premium": "Premium / luxury make"
+  },
+  "services": [
+    { "id": "engine-oil", "name": "Engine oil and filter change", "type": "Maintenance", "prices": { "compact": 180, "standard": 260, "suv": 340, "premium": 520 } },
+    { "id": "air-filter", "name": "Engine air filter replacement", "type": "Maintenance", "prices": { "compact": 55, "standard": 75, "suv": 100, "premium": 180 } },
+    { "id": "cabin-filter", "name": "Cabin air filter replacement", "type": "Maintenance", "prices": { "compact": 60, "standard": 90, "suv": 120, "premium": 220 } },
+    { "id": "brake-fluid", "name": "Brake fluid replacement", "type": "Maintenance", "prices": { "compact": 120, "standard": 160, "suv": 210, "premium": 350 } },
+    { "id": "coolant", "name": "Coolant replacement", "type": "Maintenance", "prices": { "compact": 140, "standard": 190, "suv": 260, "premium": 450 } },
+    { "id": "spark-plugs", "name": "Spark plug replacement", "type": "Maintenance", "prices": { "compact": 150, "standard": 280, "suv": 420, "premium": 850 } },
+    { "id": "battery", "name": "12V battery replacement", "type": "Repair", "prices": { "compact": 320, "standard": 420, "suv": 560, "premium": 950 } },
+    { "id": "front-brake-pads", "name": "Front brake pads replacement", "type": "Repair", "prices": { "compact": 280, "standard": 420, "suv": 600, "premium": 1200 } },
+    { "id": "rear-brake-pads", "name": "Rear brake pads replacement", "type": "Repair", "prices": { "compact": 250, "standard": 390, "suv": 560, "premium": 1050 } },
+    { "id": "brake-discs", "name": "Front brake discs and pads replacement", "type": "Repair", "prices": { "compact": 650, "standard": 950, "suv": 1400, "premium": 2800 } },
+    { "id": "tyre", "name": "One tyre replacement", "type": "Repair", "prices": { "compact": 250, "standard": 420, "suv": 650, "premium": 1300 } },
+    { "id": "alignment", "name": "Wheel alignment and balancing", "type": "Maintenance", "prices": { "compact": 90, "standard": 120, "suv": 160, "premium": 260 } },
+    { "id": "transmission-fluid", "name": "Transmission / CVT fluid service", "type": "Maintenance", "prices": { "compact": 300, "standard": 480, "suv": 700, "premium": 1200 } },
+    { "id": "serpentine-belt", "name": "Serpentine belt replacement", "type": "Repair", "prices": { "compact": 220, "standard": 340, "suv": 500, "premium": 950 } },
+    { "id": "alternator", "name": "Alternator replacement", "type": "Repair", "prices": { "compact": 700, "standard": 1000, "suv": 1500, "premium": 3200 } },
+    { "id": "starter-motor", "name": "Starter motor replacement", "type": "Repair", "prices": { "compact": 500, "standard": 750, "suv": 1100, "premium": 2400 } },
+    { "id": "radiator", "name": "Radiator replacement", "type": "Repair", "prices": { "compact": 600, "standard": 900, "suv": 1350, "premium": 2800 } },
+    { "id": "water-pump", "name": "Water pump replacement", "type": "Repair", "prices": { "compact": 650, "standard": 1000, "suv": 1500, "premium": 3200 } },
+    { "id": "shock-absorbers", "name": "Front shock absorbers (pair)", "type": "Repair", "prices": { "compact": 750, "standard": 1200, "suv": 1800, "premium": 4200 } },
+    { "id": "air-conditioning", "name": "Air-conditioning service", "type": "Maintenance", "prices": { "compact": 180, "standard": 250, "suv": 340, "premium": 650 } },
+    { "id": "wiper-blades", "name": "Wiper blades (pair)", "type": "Maintenance", "prices": { "compact": 60, "standard": 90, "suv": 130, "premium": 260 } },
+    { "id": "timing-belt", "name": "Timing belt kit replacement", "type": "Repair", "prices": { "compact": 950, "standard": 1500, "suv": 2300, "premium": 5200 } },
+    { "id": "fuel-filter", "name": "Fuel filter replacement", "type": "Maintenance", "prices": { "compact": 140, "standard": 220, "suv": 320, "premium": 650 } }
+  ]
+}

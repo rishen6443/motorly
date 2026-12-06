@@ -1,0 +1,127 @@
+{
+  "market": "Malaysia",
+  "brands": [
+    { "name": "Perodua", "models": ["Axia", "Bezza", "Myvi", "Ativa", "Alza", "Aruz", "Kancil", "Kelisa", "Kenari", "Viva", "Kembara", "Nautica", "Rusa"] },
+    { "name": "Proton", "models": ["Saga", "Persona", "Iriz", "S70", "X50", "X70", "X90", "Exora", "Waja", "Wira", "Iswara", "Satria", "Satria Neo", "Perdana", "Preve", "Suprima S", "Inspira", "Gen-2", "Savvy", "Juara", "Putra", "Arena"] },
+    { "name": "Toyota", "models": ["Vios", "Yaris", "Corolla", "Corolla Cross", "Camry", "Hilux", "Fortuner", "Innova", "Avanza", "Vellfire", "Alphard", "Rush", "Harrier", "RAV4", "Hiace", "Prius", "GR86", "GR Corolla", "Land Cruiser", "Estima"] },
+    { "name": "Honda", "models": ["City", "City Hatchback", "Civic", "Accord", "CR-V", "HR-V", "WR-V", "BR-V", "Jazz", "Odyssey", "Freed", "Stream", "Insight", "e:N1", "Prelude"] },
+    { "name": "Nissan", "models": ["Almera", "Serena", "X-Trail", "Navara", "Kicks", "Leaf", "Teana", "Sylphy", "Grand Livina", "Livina", "Juke", "Murano", "Urvan", "Patrol"] },
+    { "name": "Mazda", "models": ["Mazda2", "Mazda3", "Mazda6", "CX-3", "CX-30", "CX-5", "CX-8", "CX-9", "CX-60", "CX-80", "BT-50", "MX-5"] },
+    { "name": "Mitsubishi", "models": ["Attrage", "Xpander", "Triton", "ASX", "Outlander", "Pajero Sport", "Pajero", "Lancer", "Grandis"] },
+    { "name": "Suzuki", "models": ["Swift", "Jimny", "Vitara", "Ertiga", "S-Cross", "Ciaz", "Alto", "Carry"] },
+    { "name": "Hyundai", "models": ["Accent", "Elantra", "Kona", "Tucson", "Santa Fe", "Staria", "Ioniq 5", "Ioniq 6", "Palisade", "Creta", "i10", "i30"] },
+    { "name": "Kia", "models": ["Picanto", "Rio", "Cerato", "Seltos", "Sportage", "Sorento", "Carnival", "EV3", "EV6", "EV9", "Optima"] },
+    { "name": "Isuzu", "models": ["D-Max", "MU-X", "N-Series"] },
+    { "name": "Ford", "models": ["Ranger", "Everest", "Territory", "Mustang", "Focus", "Fiesta", "EcoSport", "Escape", "Transit"] },
+    { "name": "Subaru", "models": ["Crosstrek", "XV", "Forester", "Outback", "WRX", "BRZ", "Levorg", "Impreza"] },
+    { "name": "Mercedes-Benz", "models": ["A-Class", "B-Class", "C-Class", "E-Class", "S-Class", "CLA", "CLS", "GLA", "GLB", "GLC", "GLE", "GLS", "G-Class", "EQA", "EQB", "EQE", "EQS", "V-Class"] },
+    { "name": "BMW", "models": ["1 Series", "2 Series", "3 Series", "4 Series", "5 Series", "7 Series", "8 Series", "X1", "X2", "X3", "X4", "X5", "X6", "X7", "iX1", "iX2", "iX3", "iX", "i4", "i5", "i7", "Z4"] },
+    { "name": "Lexus", "models": ["LBX", "UX", "NX", "RX", "RZ", "ES", "IS", "LS", "LM", "GX", "LX", "LC", "RC", "CT", "GS"] },
+    { "name": "Volkswagen", "models": ["Polo", "Vento", "Golf", "Passat", "Jetta", "Tiguan", "Touareg", "Arteon", "T-Cross", "ID.4", "ID. Buzz"] },
+    { "name": "Volvo", "models": ["EX30", "EX40", "EX90", "XC40", "XC60", "XC90", "S60", "S90", "V60", "V90", "C40", "EC40"] },
+    { "name": "BYD", "models": ["Atto 3", "Dolphin", "Seal", "Sealion 6", "Sealion 7", "M6", "Han", "Tang", "e6"] },
+    { "name": "Tesla", "models": ["Model 3", "Model Y", "Model S", "Model X", "Cybertruck"] },
+    { "name": "Chery", "models": ["Omoda 5", "Omoda E5", "Tiggo 7 Pro", "Tiggo 8 Pro", "Tiggo Cross", "Tiggo 8 PHEV"] },
+    { "name": "Jaecoo", "models": ["J7", "J7 PHEV", "J8", "J6"] },
+    { "name": "GWM", "models": ["Haval H6", "Haval Jolion", "Tank 300", "Tank 500", "Ora Good Cat", "Ora 07", "Poer", "Wingle"] },
+    { "name": "MG", "models": ["MG4", "MG5", "MG ZS", "MG ZS EV", "MG HS", "MG7", "Cyberster"] },
+    { "name": "Peugeot", "models": ["208", "2008", "3008", "5008", "408"] },
+    { "name": "Renault", "models": ["Koleos", "Captur", "Megane", "Arkana", "Kangoo"] },
+    { "name": "Porsche", "models": ["718 Cayman", "718 Boxster", "911", "Taycan", "Panamera", "Macan", "Cayenne", "Macan Electric", "Cayenne Coupe"] },
+    { "name": "MINI", "models": ["Cooper", "Cooper 5-Door", "Clubman", "Countryman", "Convertible", "Aceman", "Coupe", "Paceman"] },
+    { "name": "Audi", "models": ["A1", "A3", "A4", "A5", "A6", "A7", "A8", "Q2", "Q3", "Q5", "Q7", "Q8", "e-tron", "Q4 e-tron", "Q8 e-tron"] },
+    { "name": "ORA", "models": ["Good Cat", "07", "Ballet Cat", "Lightning Cat"] }
+  ],
+  "modelYearRanges": {
+    "Perodua": {
+      "Axia": [2014, null], "Bezza": [2016, null], "Myvi": [2005, null], "Ativa": [2021, null], "Alza": [2009, null], "Aruz": [2019, null], "Kancil": [1994, 2009], "Kelisa": [2001, 2007], "Kenari": [2000, 2009], "Viva": [2007, 2014], "Kembara": [1998, 2003], "Nautica": [2008, 2009], "Rusa": [1996, 2007]
+    },
+    "Proton": {
+      "Saga": [1985, null], "Persona": [2007, null], "Iriz": [2014, null], "S70": [2023, null], "X50": [2020, null], "X70": [2018, null], "X90": [2023, null], "Exora": [2009, 2023], "Waja": [2000, 2011], "Wira": [1993, 2009], "Iswara": [1989, 2003], "Satria": [1994, 2005], "Satria Neo": [2006, 2015], "Perdana": [1995, 2020], "Preve": [2012, 2018], "Suprima S": [2013, 2018], "Inspira": [2010, 2015], "Gen-2": [2004, 2012], "Savvy": [2005, 2011], "Juara": [2001, 2004], "Putra": [1996, 2001], "Arena": [2002, 2010]
+    },
+    "Toyota": {
+      "Vios": [2003, null], "Yaris": [2019, null], "Corolla": [1966, null], "Corolla Cross": [2021, null], "Camry": [2002, null], "Hilux": [1968, null], "Fortuner": [2005, null], "Innova": [2004, null], "Avanza": [2004, 2022], "Vellfire": [2008, null], "Alphard": [2002, null], "Rush": [2006, null], "Harrier": [1997, null], "RAV4": [1994, null], "Hiace": [1967, null], "Prius": [1997, 2022], "GR86": [2012, null], "GR Corolla": [2023, null], "Land Cruiser": [1951, null], "Estima": [1990, 2019]
+    },
+    "Honda": {
+      "City": [1996, null], "City Hatchback": [2021, null], "Civic": [1972, null], "Accord": [1976, null], "CR-V": [1995, null], "HR-V": [2015, null], "WR-V": [2023, null], "BR-V": [2016, 2021], "Jazz": [2001, 2021], "Odyssey": [1994, 2022], "Freed": [2008, 2016], "Stream": [2000, 2014], "Insight": [2009, 2014], "e:N1": [2024, null], "Prelude": [1978, 2001]
+    },
+    "Nissan": {
+      "Almera": [2011, null], "Serena": [1991, null], "X-Trail": [2000, null], "Navara": [1986, null], "Kicks": [2016, null], "Leaf": [2010, null], "Teana": [2003, 2019], "Sylphy": [2000, 2019], "Grand Livina": [2007, 2019], "Livina": [2000, 2022], "Juke": [2010, 2019], "Murano": [2002, 2024], "Urvan": [1980, null], "Patrol": [1951, null]
+    },
+    "Mazda": {
+      "Mazda2": [2002, null], "Mazda3": [2003, null], "Mazda6": [2002, null], "CX-3": [2015, 2021], "CX-30": [2019, null], "CX-5": [2012, null], "CX-8": [2017, 2023], "CX-9": [2006, 2023], "CX-60": [2022, null], "CX-80": [2024, null], "BT-50": [2006, null], "MX-5": [1989, null]
+    },
+    "Mitsubishi": {
+      "Attrage": [2013, 2022], "Xpander": [2017, null], "Triton": [1978, null], "ASX": [2010, 2023], "Outlander": [2001, 2021], "Pajero Sport": [1996, 2023], "Pajero": [1982, 2021], "Lancer": [1973, 2017], "Grandis": [2003, 2011]
+    },
+    "Suzuki": {
+      "Swift": [2000, null], "Jimny": [1970, null], "Vitara": [1988, null], "Ertiga": [2012, 2022], "S-Cross": [2013, null], "Ciaz": [2014, 2022], "Alto": [1979, null], "Carry": [1961, null]
+    },
+    "Hyundai": {
+      "Accent": [1994, 2022], "Elantra": [1990, null], "Kona": [2017, null], "Tucson": [2004, null], "Santa Fe": [2000, null], "Staria": [2021, null], "Ioniq 5": [2021, null], "Ioniq 6": [2022, null], "Palisade": [2018, null], "Creta": [2014, null], "i10": [2007, null], "i30": [2007, 2020]
+    },
+    "Kia": {
+      "Picanto": [2004, null], "Rio": [1999, 2023], "Cerato": [2003, null], "Seltos": [2019, null], "Sportage": [1993, null], "Sorento": [2002, null], "Carnival": [1998, null], "EV3": [2024, null], "EV6": [2021, null], "EV9": [2023, null], "Optima": [2000, 2020]
+    },
+    "Isuzu": {
+      "D-Max": [2002, null], "MU-X": [2013, null], "N-Series": [1980, null]
+    },
+    "Ford": {
+      "Ranger": [1983, null], "Everest": [2003, null], "Territory": [2018, null], "Mustang": [1964, null], "Focus": [1998, 2021], "Fiesta": [1976, 2019], "EcoSport": [2012, 2022], "Escape": [2000, 2019], "Transit": [1965, null]
+    },
+    "Subaru": {
+      "Crosstrek": [2023, null], "XV": [2011, 2022], "Forester": [1997, null], "Outback": [1994, null], "WRX": [1992, null], "BRZ": [2012, null], "Levorg": [2014, 2020], "Impreza": [1992, null]
+    },
+    "Mercedes-Benz": {
+      "A-Class": [1997, null], "B-Class": [2005, 2019], "C-Class": [1993, null], "E-Class": [1984, null], "S-Class": [1972, null], "CLA": [2013, null], "CLS": [2004, 2023], "GLA": [2013, null], "GLB": [2019, null], "GLC": [2015, null], "GLE": [1997, null], "GLS": [2006, null], "G-Class": [1979, null], "EQA": [2021, null], "EQB": [2021, null], "EQE": [2022, null], "EQS": [2021, null], "V-Class": [1996, null]
+    },
+    "BMW": {
+      "1 Series": [2004, null], "2 Series": [2014, null], "3 Series": [1975, null], "4 Series": [2013, null], "5 Series": [1972, null], "7 Series": [1977, null], "8 Series": [1989, 2025], "X1": [2009, null], "X2": [2017, null], "X3": [2003, null], "X4": [2014, null], "X5": [1999, null], "X6": [2008, null], "X7": [2018, null], "iX1": [2022, null], "iX2": [2023, null], "iX3": [2020, null], "iX": [2021, null], "i4": [2021, null], "i5": [2023, null], "i7": [2022, null], "Z4": [2002, null]
+    },
+    "Lexus": {
+      "LBX": [2023, null], "UX": [2018, null], "NX": [2014, null], "RX": [1998, null], "RZ": [2022, null], "ES": [1989, null], "IS": [1998, null], "LS": [1989, null], "LM": [2019, null], "GX": [2002, null], "LX": [1995, null], "LC": [2017, null], "RC": [2014, 2024], "CT": [2010, 2022], "GS": [1991, 2020]
+    },
+    "Volkswagen": {
+      "Polo": [1975, 2017], "Vento": [2010, 2020], "Golf": [1974, null], "Passat": [1973, 2022], "Jetta": [1979, 2018], "Tiguan": [2007, null], "Touareg": [2002, null], "Arteon": [2017, 2023], "T-Cross": [2018, null], "ID.4": [2020, null], "ID. Buzz": [2022, null]
+    },
+    "Volvo": {
+      "EX30": [2023, null], "EX40": [2024, null], "EX90": [2022, null], "XC40": [2017, null], "XC60": [2008, null], "XC90": [2002, null], "S60": [2000, 2024], "S90": [1996, null], "V60": [2010, 2024], "V90": [1996, 2024], "C40": [2021, 2024], "EC40": [2024, null]
+    },
+    "BYD": {
+      "Atto 3": [2022, null], "Dolphin": [2021, null], "Seal": [2022, null], "Sealion 6": [2021, null], "Sealion 7": [2024, null], "M6": [2024, null], "Han": [2020, null], "Tang": [2015, null], "e6": [2009, 2020]
+    },
+    "Tesla": {
+      "Model 3": [2017, null], "Model Y": [2020, null], "Model S": [2012, null], "Model X": [2015, null], "Cybertruck": [2023, null]
+    },
+    "Chery": {
+      "Omoda 5": [2022, null], "Omoda E5": [2023, null], "Tiggo 7 Pro": [2019, null], "Tiggo 8 Pro": [2018, null], "Tiggo Cross": [2024, null], "Tiggo 8 PHEV": [2021, null]
+    },
+    "Jaecoo": {
+      "J7": [2023, null], "J7 PHEV": [2024, null], "J8": [2023, null], "J6": [2024, null]
+    },
+    "GWM": {
+      "Haval H6": [2011, null], "Haval Jolion": [2020, null], "Tank 300": [2021, null], "Tank 500": [2021, null], "Ora Good Cat": [2018, null], "Ora 07": [2023, null], "Poer": [2019, null], "Wingle": [2006, 2020]
+    },
+    "MG": {
+      "MG4": [2022, null], "MG5": [2012, null], "MG ZS": [2017, null], "MG ZS EV": [2019, null], "MG HS": [2018, null], "MG7": [2022, null], "Cyberster": [2023, null]
+    },
+    "Peugeot": {
+      "208": [2012, null], "2008": [2013, null], "3008": [2008, null], "5008": [2009, null], "408": [2010, null]
+    },
+    "Renault": {
+      "Koleos": [2000, 2023], "Captur": [2013, null], "Megane": [1995, null], "Arkana": [2019, null], "Kangoo": [1997, null]
+    },
+    "Porsche": {
+      "718 Cayman": [2016, null], "718 Boxster": [2016, null], "911": [1963, null], "Taycan": [2019, null], "Panamera": [2009, null], "Macan": [2014, null], "Cayenne": [2002, null], "Macan Electric": [2024, null], "Cayenne Coupe": [2019, null]
+    },
+    "MINI": {
+      "Cooper": [1959, null], "Cooper 5-Door": [2014, null], "Clubman": [2007, 2023], "Countryman": [2010, null], "Convertible": [2004, null], "Aceman": [2024, null], "Coupe": [2011, 2015], "Paceman": [2012, 2016]
+    },
+    "Audi": {
+      "A1": [2010, null], "A3": [1996, null], "A4": [1994, 2024], "A5": [2007, 2024], "A6": [1994, null], "A7": [2010, 2024], "A8": [1994, 2024], "Q2": [2016, 2023], "Q3": [2011, null], "Q5": [2008, null], "Q7": [2005, null], "Q8": [2018, null], "e-tron": [2018, 2022], "Q4 e-tron": [2021, null], "Q8 e-tron": [2022, 2024]
+    },
+    "ORA": {
+      "Good Cat": [2018, null], "07": [2023, null], "Ballet Cat": [2021, 2025], "Lightning Cat": [2022, 2025]
+    }
+  }
+}
